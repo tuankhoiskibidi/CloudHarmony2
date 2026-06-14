@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CloudHarmony · Trang chủ</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <style>
+    body { background-color: #f4f5f6; font-family: system-ui, sans-serif; }
+    .card-soft { border-radius: 1.5rem; border: 1px solid #e2e6ea; }
+  </style>
+  <script>
+(function(){if(!window.chatbase||window.chatbase("getState")!=="initialized"){window.chatbase=(...arguments)=>{if(!window.chatbase.q){window.chatbase.q=[]}window.chatbase.q.push(arguments)};window.chatbase=new Proxy(window.chatbase,{get(target,prop){if(prop==="q"){return target.q}return(...args)=>target(prop,...args)}})}const onLoad=function(){const script=document.createElement("script");script.src="https://www.chatbase.co/embed.min.js";script.id="K0nONPEADPJPY9TYpznS7";script.domain="www.chatbase.co";document.body.appendChild(script)};if(document.readyState==="complete"){onLoad()}else{window.addEventListener("load",onLoad)}})();
+</script>
+</head>
+<body  class="d-flex flex-column min-vh-100"></body>
+
+<nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top border-bottom">
+  <div class="container">
+    <a class="navbar-brand fw-semibold text-secondary" href="main.html">
+      <i class="bi bi-cloud-sun fs-4 me-2 text-secondary"></i>CloudHarmony
+    </a>
+
+    <!-- Logo đăng nhập kế bên -->
+    <div class="dropdown d-inline-block ms-2 me-auto">
+      <a href="#" class="text-secondary dropdown-toggle" role="button" data-bs-toggle="dropdown" aria-expanded="false" style="text-decoration:none;">
+        <i class="bi bi-person-circle fs-3"></i>
+      </a>
+      <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="dangnhap.html"><i class="bi bi-box-arrow-in-right me-2"></i>Đăng nhập</a></li>
+        <li><a class="dropdown-item" href="dangki.html"><i class="bi bi-person-plus me-2"></i>Đăng ký</a></li>
+      </ul>
+    </div>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbar">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="main.html">Trang chủ</a></li>
+        <li class="nav-item"><a class="nav-link" href="tthomay.html">Hôm nay</a></li>
+        <li class="nav-item"><a class="nav-link" href="tt7ngay.html">7 ngày</a></li>
+        <li class="nav-item"><a class="nav-link" href="ttthang.html">Thời tiết tháng</a></li>
+        <li class="nav-item"><a class="nav-link" href="ttthegioi.html">Quốc gia</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<main class="container my-4 flex-grow-1">
+  <div class="row g-4">
+    <div class="col-lg-5">
+      <div class="card card-soft p-4 shadow-sm bg-white">
+        <h5><i class="bi bi-geo-alt-fill me-1"></i><span id="cityName , country ">...</span></h5>
+        <div class="text-center my-3">
+          <i class=" text-secondary" id="weatherIcon"></i>
+          <div class="display-4 fw-bold" id = "temperature">...°C</div>
+          <p id = "weatherDescription">...</p>
+          <p class="text-muted small" id="weatherDetails">...</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-lg-7">
+      <div class="card card-soft p-4 shadow-sm bg-white mb-4">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+          <h5 class="fw-semibold"><i class="bi bi-calendar-week me-2"></i>Dự báo 7 ngày tới</h5>
+          <a href="tt7ngay.html" class="btn btn-outline-secondary btn-sm rounded-pill">Xem tất cả</a>
+        </div>
+        <div class="row text-center">
+          <div class="col p-2 border rounded-3 mx-1 bg-light">T2<br><i class="bi bi-cloud-rain fs-4"></i><br>28° 24°</div>
+          <div class="col p-2 border rounded-3 mx-1 bg-light">T3<br><i class="bi bi-sun fs-4"></i><br>31° 25°</div>
+          <div class="col p-2 border rounded-3 mx-1 bg-light">T4<br><i class="bi bi-cloud-lightning fs-4"></i><br>27° 23°</div>
+          <div class="col p-2 border rounded-3 mx-1 bg-light">T5<br><i class="bi bi-cloud-sun fs-4"></i><br>30° 26°</div>
+          <div class="col p-2 border rounded-3 mx-1 bg-light">T6<br><i class="bi bi-cloud-drizzle fs-4"></i><br>26° 22°</div>
+        </div>
+      </div>
+
+      <div class="card card-soft p-4 shadow-sm bg-white">
+        <div class="d-flex justify-content-between align-items-center mb-4  ">
+          <h5 class="fw-semibold"><i class="bi bi-heart me-2"></i> Nơi yêu thích </h5>
+          <a href="ttthegioi.html" class="btn btn-outline-secondary btn-sm rounded-pill">Xem thêm</a>
+        </div>
+        <div class="row text-center">
+          <div class="col p-2 border rounded-3 mx-1 bg-light">T2<br><i class="bi bi-cloud-rain fs-4"></i><br>28° 24°</div>
+          <div class="col p-2 border rounded-3 mx-1 bg-light">T3<br><i class="bi bi-sun fs-4"></i><br>31° 25°</div>
+          <div class="col p-2 border rounded-3 mx-1 bg-light">T4<br><i class="bi bi-cloud-lightning fs-4"></i><br>27° 23°</div>
+          <div class="col p-2 border rounded-3 mx-1 bg-light">T5<br><i class="bi bi-cloud-sun fs-4"></i><br>30° 26°</div>
+          <div class="col p-2 border rounded-3 mx-1 bg-light">T6<br><i class="bi bi-cloud-drizzle fs-4"></i><br>26° 22°</div>
+        </div>  
+      </div>
+    </div>
+  </div>
+
+    
+
+
+  <div class="d-flex justify-content-between align-items-center mb-3 mt-4">
+    <h4 class="mb-0"><i class="bi bi-calendar-month me-2"></i>Thời tiết tháng 6/2025</h4>
+    <div class="d-flex align-items-center">
+      <label class="me-2 fw-semibold text-secondary"><i class="bi bi-geo-alt-fill"></i></label>
+      <select id="citySelect" class="form-select form-select-sm rounded-pill" style="width: auto;" onchange="updateCity()">
+        <option value="hanoi" selected>Hà Nội</option>
+        <option value="hcm">Hồ Chí Minh</option>
+        <option value="danang">Đà Nẵng</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="card card-soft bg-white p-3">
+    <div class="table-responsive">
+      <table class="table table-borderless align-middle text-center mb-0">
+        <thead class="table-light">
+          <tr>
+            <th>Ngày</th>
+            <th>Thời tiết</th>
+            <th>Cao nhất</th>
+            <th>Thấp nhất</th>
+            <th>Độ ẩm</th>
+            <th>Gió</th>
+          </tr>
+        </thead>
+        <tbody id="monthlyBody">
+        </tbody>
+      </table>
+    </div>
+  </div>
+</main>
+
+
+
+<footer class="bg-white border-top py-3 mt-4 text-center text-muted small mt-auto">
+  ©  Make by khoi 
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

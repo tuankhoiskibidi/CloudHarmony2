@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CloudHarmony · Thời tiết hôm nay</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <style>
+    body { background-color: #f4f5f6; font-family: system-ui, sans-serif; }
+    .card-soft { border-radius: 1.5rem; border: 1px solid #e2e6ea; }
+    .info-icon { font-size: 1.6rem; color: #6c757d; }
+  </style>
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+<nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top border-bottom">
+  <div class="container">
+    <a class="navbar-brand fw-semibold text-secondary" href="main.html">
+      <i class="bi bi-cloud-sun fs-4 me-2 text-secondary"></i>CloudHarmony
+    </a>
+
+    <!-- Logo đăng nhập kế bên -->
+    <div class="dropdown d-inline-block ms-2 me-auto">
+      <a href="#" class="text-secondary dropdown-toggle" role="button" data-bs-toggle="dropdown" aria-expanded="false" style="text-decoration:none;">
+        <i class="bi bi-person-circle fs-3"></i>
+      </a>
+      <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="dangnhap.html"><i class="bi bi-box-arrow-in-right me-2"></i>Đăng nhập</a></li>
+        <li><a class="dropdown-item" href="dangki.html"><i class="bi bi-person-plus me-2"></i>Đăng ký</a></li>
+      </ul>
+    </div>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbar">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="main.html">Trang chủ</a></li>
+        <li class="nav-item"><a class="nav-link" href="tthomay.html">Hôm nay</a></li>
+        <li class="nav-item"><a class="nav-link" href="tt7ngay.html">7 ngày</a></li>
+        <li class="nav-item"><a class="nav-link" href="ttthang.html">Thời tiết tháng</a></li>
+        <li class="nav-item"><a class="nav-link" href="ttthegioi.html">Quốc gia</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<main class="container my-4 flex-grow-1">
+  <h4 class="mb-3"><i class="bi bi-sunrise me-2"></i>Thời tiết hôm nay tại Hà Nội</h4>
+
+  <!-- Card chính: nhiệt độ + mô tả -->
+  <div class="card card-soft p-4 bg-white mb-4">
+    <div class="row align-items-center">
+      <div class="col-md-6 text-center">
+        <i class="bi bi-cloud-sun display-1 text-secondary"></i>
+        <div class="display-3 fw-bold">29°C</div>
+        <p class="lead">Nhiều mây, nắng nhẹ</p>
+        <p class="text-muted">Cảm giác như 31°C</p>
+      </div>
+      <div class="col-md-6">
+        <ul class="list-group list-group-flush">
+          <li class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+            <span><i class="bi bi-umbrella me-2"></i>Tỉ lệ mưa</span>
+            <strong>24%</strong>
+          </li>
+          <li class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+            <span><i class="bi bi-droplet me-2"></i>Độ ẩm</span>
+            <strong>68%</strong>
+          </li>
+          <li class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+            <span><i class="bi bi-wind me-2"></i>Gió</span>
+            <strong>12 km/h (Tây Nam)</strong>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Các thông số môi trường chi tiết -->
+  <div class="row g-3">
+    <div class="col-sm-6 col-lg-3">
+      <div class="card card-soft p-3 text-center bg-white h-100">
+        <i class="bi bi-eye info-icon mb-2"></i>
+        <h6 class="text-muted">Tầm nhìn</h6>
+        <p class="fw-bold fs-5 mb-0">10 km</p>
+        <small class="text-muted">Khá tốt</small>
+      </div>
+    </div>
+    <div class="col-sm-6 col-lg-3">
+      <div class="card card-soft p-3 text-center bg-white h-100">
+        <i class="bi bi-sun info-icon mb-2"></i>
+        <h6 class="text-muted">Chỉ số UV</h6>
+        <p class="fw-bold fs-5 mb-0">6 (Cao)</p>
+        <small class="text-muted">Nên dùng kem chống nắng</small>
+      </div>
+    </div>
+    <div class="col-sm-6 col-lg-3">
+      <div class="card card-soft p-3 text-center bg-white h-100">
+        <i class="bi bi-speedometer2 info-icon mb-2"></i>
+        <h6 class="text-muted">Áp suất</h6>
+        <p class="fw-bold fs-5 mb-0">1012 hPa</p>
+        <small class="text-muted">Ổn định</small>
+      </div>
+    </div>
+    <div class="col-sm-6 col-lg-3">
+      <div class="card card-soft p-3 text-center bg-white h-100">
+        <i class="bi bi-thermometer-half info-icon mb-2"></i>
+        <h6 class="text-muted">Điểm sương</h6>
+        <p class="fw-bold fs-5 mb-0">22°C</p>
+        <small class="text-muted">Không quá oi bức</small>
+      </div>
+    </div>
+    <div class="col-sm-6 col-lg-3">
+      <div class="card card-soft p-3 text-center bg-white h-100">
+        <i class="bi bi-cloud-haze2 info-icon mb-2"></i>
+        <h6 class="text-muted">Chất lượng không khí</h6>
+        <p class="fw-bold fs-5 mb-0">AQI 68</p>
+        <small class="text-muted">Trung bình</small>
+      </div>
+    </div>
+    <div class="col-sm-6 col-lg-3">
+      <div class="card card-soft p-3 text-center bg-white h-100">
+        <i class="bi bi-arrow-down-up info-icon mb-2"></i>
+        <h6 class="text-muted">Hướng gió</h6>
+        <p class="fw-bold fs-5 mb-0">Tây Nam</p>
+        <small class="text-muted">220°</small>
+      </div>
+    </div>
+    <div class="col-sm-6 col-lg-3">
+      <div class="card card-soft p-3 text-center bg-white h-100">
+        <i class="bi bi-sunrise info-icon mb-2"></i>
+        <h6 class="text-muted">Bình minh</h6>
+        <p class="fw-bold fs-5 mb-0">5:42 AM</p>
+        <small class="text-muted">Hoàng hôn 6:12 PM</small>
+      </div>
+    </div>
+    <div class="col-sm-6 col-lg-3">
+      <div class="card card-soft p-3 text-center bg-white h-100">
+        <i class="bi bi-moisture info-icon mb-2"></i>
+        <h6 class="text-muted">Lượng mưa</h6>
+        <p class="fw-bold fs-5 mb-0">0.4 mm</p>
+        <small class="text-muted">Trong giờ qua</small>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="bg-white border-top py-3 text-center text-muted small mt-auto">
+  <div class="container">
+    ©  Make by khoi 
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

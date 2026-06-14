@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CloudHarmony · 7 ngày</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <style>
+    body { background-color: #f4f5f6; font-family: system-ui, sans-serif; }
+    .card-soft { border-radius: 1.5rem; border: 1px solid #e2e6ea; }
+  </style>
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+<nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top border-bottom">
+  <div class="container">
+    <a class="navbar-brand fw-semibold text-secondary" href="main.html">
+      <i class="bi bi-cloud-sun fs-4 me-2 text-secondary"></i>CloudHarmony
+    </a>
+
+    <!-- Logo đăng nhập kế bên -->
+    <div class="dropdown d-inline-block ms-2 me-auto">
+      <a href="#" class="text-secondary dropdown-toggle" role="button" data-bs-toggle="dropdown" aria-expanded="false" style="text-decoration:none;">
+        <i class="bi bi-person-circle fs-3"></i>
+      </a>
+      <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="dangnhap.html"><i class="bi bi-box-arrow-in-right me-2"></i>Đăng nhập</a></li>
+        <li><a class="dropdown-item" href="dangki.html"><i class="bi bi-person-plus me-2"></i>Đăng ký</a></li>
+      </ul>
+    </div>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbar">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="main.html">Trang chủ</a></li>
+        <li class="nav-item"><a class="nav-link" href="tthomay.html">Hôm nay</a></li>
+        <li class="nav-item"><a class="nav-link" href="tt7ngay.html">7 ngày</a></li>
+        <li class="nav-item"><a class="nav-link" href="ttthang.html">Thời tiết tháng</a></li>
+        <li class="nav-item"><a class="nav-link" href="ttthegioi.html">Quốc gia</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<main class="container my-4 flex-grow-1">
+  <h4 class="mb-3"><i class="bi bi-calendar-week me-2"></i>Dự báo 7 ngày · Hà Nội</h4>
+  <div class="row row-cols-1 g-3">
+    <div class="col"><div class="card card-soft p-3 bg-white"><div class="row align-items-center"><div class="col-2 text-center fw-bold">T2</div><div class="col-2 text-center"><i class="bi bi-cloud-rain fs-2"></i></div><div class="col">Nhiều mây, mưa rào</div><div class="col text-end fw-bold">28° / 24°</div></div></div></div>
+    <div class="col"><div class="card card-soft p-3 bg-white"><div class="row align-items-center"><div class="col-2 text-center fw-bold">T3</div><div class="col-2 text-center"><i class="bi bi-sun fs-2"></i></div><div class="col">Trời nắng</div><div class="col text-end fw-bold">31° / 25°</div></div></div></div>
+    <div class="col"><div class="card card-soft p-3 bg-white"><div class="row align-items-center"><div class="col-2 text-center fw-bold">T4</div><div class="col-2 text-center"><i class="bi bi-cloud-lightning fs-2"></i></div><div class="col">Giông bão</div><div class="col text-end fw-bold">27° / 23°</div></div></div></div>
+    <div class="col"><div class="card card-soft p-3 bg-white"><div class="row align-items-center"><div class="col-2 text-center fw-bold">T5</div><div class="col-2 text-center"><i class="bi bi-cloud-sun fs-2"></i></div><div class="col">Có mây, nắng nhẹ</div><div class="col text-end fw-bold">30° / 26°</div></div></div></div>
+    <div class="col"><div class="card card-soft p-3 bg-white"><div class="row align-items-center"><div class="col-2 text-center fw-bold">T6</div><div class="col-2 text-center"><i class="bi bi-cloud-drizzle fs-2"></i></div><div class="col">Mưa phùn</div><div class="col text-end fw-bold">26° / 22°</div></div></div></div>
+    <div class="col"><div class="card card-soft p-3 bg-white"><div class="row align-items-center"><div class="col-2 text-center fw-bold">T7</div><div class="col-2 text-center"><i class="bi bi-clouds fs-2"></i></div><div class="col">U ám</div><div class="col text-end fw-bold">25° / 21°</div></div></div></div>
+    <div class="col"><div class="card card-soft p-3 bg-white"><div class="row align-items-center"><div class="col-2 text-center fw-bold">CN</div><div class="col-2 text-center"><i class="bi bi-cloud-sun fs-2"></i></div><div class="col">Ít mây, ấm</div><div class="col text-end fw-bold">29° / 24°</div></div></div></div>
+  </div>
+</main>
+
+<footer class="bg-white border-top py-3 mt-4 text-center text-muted small mt-auto">
+   ©  Make by khoi 
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
