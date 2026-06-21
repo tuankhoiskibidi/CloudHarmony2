@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CloudHarmony · Trang chủ</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <style>
+    body {
+      background-color: #f4f5f6;
+      font-family: system-ui, sans-serif;
+    }
+
+    .card-soft {
+      border-radius: 1.5rem;
+      border: 1px solid #e2e6ea;
+    }
+  </style>
+  <script>
+    (function () { if (!window.chatbase || window.chatbase("getState") !== "initialized") { window.chatbase = (...arguments) => { if (!window.chatbase.q) { window.chatbase.q = [] } window.chatbase.q.push(arguments) }; window.chatbase = new Proxy(window.chatbase, { get(target, prop) { if (prop === "q") { return target.q } return (...args) => target(prop, ...args) } }) } const onLoad = function () { const script = document.createElement("script"); script.src = "https://www.chatbase.co/embed.min.js"; script.id = "K0nONPEADPJPY9TYpznS7"; script.domain = "www.chatbase.co"; document.body.appendChild(script) }; if (document.readyState === "complete") { onLoad() } else { window.addEventListener("load", onLoad) } })();
+  </script>
+</head>
+
+<body class="d-flex flex-column min-vh-100"></body>
+
+<nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top border-bottom">
+  <div class="container">
+    <a class="navbar-brand fw-semibold text-secondary" href="index.html">
+      <i class="bi bi-cloud-sun fs-4 me-2 text-secondary"></i>CloudHarmony
+    </a>
+
+    <!-- Logo đăng nhập kế bên -->
+    <div class="dropdown d-inline-block ms-2 me-auto" id = "userArea">
+      <a href="#" class="text-secondary dropdown-toggle" role="button" data-bs-toggle="dropdown" aria-expanded="false" style="text-decoration:none;">
+        <i class="bi bi-person-circle fs-3"></i>
+      </a>
+      <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="dangnhap.html"><i class="bi bi-box-arrow-in-right me-2"></i>Đăng nhập</a></li>
+        <li><a class="dropdown-item" href="dangki.html"><i class="bi bi-person-plus me-2"></i>Đăng ký</a></li>
+      </ul>
+      
+    </div>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbar">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Trang chủ</a></li>
+        <li class="nav-item"><a class="nav-link" href="tthomay.html">Hôm nay</a></li>
+        <li class="nav-item"><a class="nav-link" href="tt7ngay.html">7 ngày</a></li>
+        <li class="nav-item"><a class="nav-link" href="ttthang.html">Thời tiết tháng</a></li>
+        <li class="nav-item"><a class="nav-link" href="ttthegioi.html">Quốc gia</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<main class="container my-4 flex-grow-1">
+  <div class="row g-4">
+    <div class="col-lg-5">
+      <div class="card card-soft p-4 shadow-sm bg-white">
+        <h5><i class="bi bi-geo-alt-fill me-1"></i><span id="cityName , country ">...</span></h5>
+        <div class="text-center my-3">
+          <i class=" text-secondary" id="weatherIcon"></i>
+          <div class="display-4 fw-bold" id="temperature">...°C</div>
+          <p id="weatherDescription">...</p>
+          <p class="text-muted small" id="weatherDetails">...</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-lg-7">
+      <div class="card card-soft p-4 shadow-sm bg-white mb-4">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+          <h5 class="fw-semibold"><i class="bi bi-calendar-week me-2"></i>Dự báo 7 ngày tới</h5>
+          <a href="tt7ngay.html" class="btn btn-outline-secondary btn-sm rounded-pill">Xem tất cả</a>
+        </div>
+        <div class="row text-center">
+          <div class="row justify-content-center" id ="weeklyContainer">
+            <!-- Hàng 1: T2 → T5 -->
+            <div class="row justify-content-center g-3" id="row1">
+             
+
+
+
+             <div class="row justify-content-center g-3" id="row2">
+              
+             </div>
+
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+
+
+
+</main>
+
+
+
+<footer class="bg-white border-top py-3 mt-4 text-center text-muted small mt-auto">
+  © Make by khoi
+</footer>
+ <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+ <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+ <script>
+        // ========== CẤU HÌNH FIREBASE (THAY BẰNG THÔNG TIN CỦA BẠN) ==========
+        const firebaseConfig = {
+        apiKey: "AIzaSyAypHD1pV7MAFsUdJlecaeBbzXy80KDXXU",
+        authDomain: "khoi-lau.firebaseapp.com",
+        projectId: "khoi-lau",
+        storageBucket: "khoi-lau.firebasestorage.app",
+        messagingSenderId: "60684262127",
+        appId: "1:60684262127:web:4f093d9109a0a91192d91a",
+    
+        };
+
+        firebase.initializeApp(firebaseConfig);
+        const auth = firebase.auth();
+
+        // ========== CẬP NHẬT NAVBAR KHI TRẠNG THÁI ĐĂNG NHẬP THAY ĐỔI ==========
+        const userArea = document.getElementById('userArea');
+
+        function updateNavbar(user) {
+            if (user) {
+                
+                const displayName = user.displayName || user.email.split('@')[0];
+                userArea.innerHTML = `
+                    <div class="dropdown d-inline-block">
+                        <a href="#" class="text-secondary dropdown-toggle d-flex align-items-center" role="button" data-bs-toggle="dropdown" aria-expanded="false" style="text-decoration:none;">
+                            <i class="bi bi-person-check fs-5 me-1"></i>
+                            <span class="small fw-semibold">Chào, ${displayName}</span>
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-end">
+                            <li><span class="dropdown-item-text small text-muted">${user.email}</span></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="#" id="logoutBtn"><i class="bi bi-box-arrow-right me-2"></i>Đăng xuất</a></li>
+                        </ul>
+                    </div>
+                `;
+
+                // Gắn sự kiện đăng xuất
+                document.getElementById('logoutBtn').addEventListener('click', async (e) => {
+                    e.preventDefault();
+                    await auth.signOut();
+                    // onAuthStateChanged sẽ tự gọi updateNavbar(null)
+                });
+            } else {
+                // Chưa đăng nhập
+                userArea.innerHTML = `
+                    <div class="dropdown d-inline-block">
+                        <a href="#" class="text-secondary dropdown-toggle" role="button" data-bs-toggle="dropdown" aria-expanded="false" style="text-decoration:none;">
+                            <i class="bi bi-person-circle fs-3"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="dangnhap.html"><i class="bi bi-box-arrow-in-right me-2"></i>Đăng nhập</a></li>
+                            <li><a class="dropdown-item" href="dangki.html"><i class="bi bi-person-plus me-2"></i>Đăng ký</a></li>
+                        </ul>
+                    </div>
+                `;
+            }
+        }
+
+
+        auth.onAuthStateChanged(user => {
+            updateNavbar(user);
+        });
+    </script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/index.js"></script>
+</body>
+
+</html>

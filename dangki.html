@@ -1,90 +1,158 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CloudHarmony · Đăng ký</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
-  <style>
-    body { background-color: #f4f5f6; font-family: system-ui, sans-serif; }
-    .card-soft { border-radius: 1.5rem; border: 1px solid #e2e6ea; }
-  </style>
-  <script>
-(function(){if(!window.chatbase||window.chatbase("getState")!=="initialized"){window.chatbase=(...arguments)=>{if(!window.chatbase.q){window.chatbase.q=[]}window.chatbase.q.push(arguments)};window.chatbase=new Proxy(window.chatbase,{get(target,prop){if(prop==="q"){return target.q}return(...args)=>target(prop,...args)}})}const onLoad=function(){const script=document.createElement("script");script.src="https://www.chatbase.co/embed.min.js";script.id="K0nONPEADPJPY9TYpznS7";script.domain="www.chatbase.co";document.body.appendChild(script)};if(document.readyState==="complete"){onLoad()}else{window.addEventListener("load",onLoad)}})();
-</script>
+    <meta charset="UTF-8">
+    <title>CloudHarmony · Đăng ký</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
 </head>
-<body class="d-flex flex-column min-vh-100">
+<body class="bg-light">
 
-<nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top border-bottom">
-  <div class="container">
-    <a class="navbar-brand fw-semibold text-secondary" href="main.html">
-      <i class="bi bi-cloud-sun fs-4 me-2 text-secondary"></i>CloudHarmony
-    </a>
+    <!-- ==================== NAVBAR ==================== -->
+    <nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-semibold text-secondary" href="index.html">
+                <i class="bi bi-cloud-sun fs-4 me-2"></i>CloudHarmony
+            </a>
+            <div class="collapse navbar-collapse">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Trang chủ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="tthomay.html">Hôm nay</a></li>
+                    <li class="nav-item"><a class="nav-link" href="tt7ngay.html">7 ngày</a></li>
+                    <li class="nav-item"><a class="nav-link" href="ttthang.html">Tháng</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="dangki.html">Đăng ký</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
 
-    <!-- Logo đăng nhập kế bên -->
-    <div class="dropdown d-inline-block ms-2 me-auto">
-      <a href="#" class="text-secondary dropdown-toggle" role="button" data-bs-toggle="dropdown" aria-expanded="false" style="text-decoration:none;">
-        <i class="bi bi-person-circle fs-3"></i>
-      </a>
-      <ul class="dropdown-menu">
-        <li><a class="dropdown-item" href="dangnhap.html"><i class="bi bi-box-arrow-in-right me-2"></i>Đăng nhập</a></li>
-        <li><a class="dropdown-item" href="dangki.html"><i class="bi bi-person-plus me-2"></i>Đăng ký</a></li>
-      </ul>
+    <!-- ==================== FORM ĐĂNG KÝ ==================== -->
+    <div class="container mt-5">
+        <div class="row justify-content-center">
+            <div class="col-md-5 col-lg-4">
+                <div class="card shadow p-4 rounded-4">
+                    <h3 class="text-center mb-3"><i class="bi bi-person-plus me-2"></i>Đăng ký</h3>
+                    <div id="errorMessage" class="alert alert-danger d-none small"></div>
+                    <div id="successMessage" class="alert alert-success d-none small"></div>
+                    <form id="registerForm">
+                        <div class="mb-3">
+                            <label class="form-label">Họ và tên</label>
+                            <input type="text" id="fullName" class="form-control rounded-pill" placeholder="Nhập họ tên">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Email</label>
+                            <input type="email" id="email" class="form-control rounded-pill" placeholder="Nhập email">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Mật khẩu</label>
+                            <div class="input-group">
+                                <input type="password" id="password" class="form-control rounded-start-pill password-input" placeholder="Tạo mật khẩu (ít nhất 6 ký tự)">
+                                <span class="input-group-text rounded-end-pill bg-white">
+                                    <button type="button" class="btn btn-link text-muted p-0 toggle-password border-0" style="text-decoration:none;">
+                                        <i class="bi bi-eye"></i>
+                                    </button>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Xác nhận mật khẩu</label>
+                            <input type="password" id="confirmPassword" class="form-control rounded-pill" placeholder="Nhập lại mật khẩu">
+                        </div>
+                        <button type="submit" class="btn btn-secondary w-100 rounded-pill fw-semibold">
+                            <i class="bi bi-person-plus me-1"></i>Đăng ký
+                        </button>
+                        <p class="text-center mt-3 mb-0 small">
+                            Đã có tài khoản? <a href="dangnhap.html">Đăng nhập</a>
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </div>
     </div>
 
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar">
-      <span class="navbar-toggler-icon"></span>
-    </button>
+    <!-- ==================== FIREBASE SDK ==================== -->
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
 
-    <div class="collapse navbar-collapse" id="navbar">
-      <ul class="navbar-nav ms-auto">
-        <li class="nav-item"><a class="nav-link" href="main.html">Trang chủ</a></li>
-        <li class="nav-item"><a class="nav-link" href="tthomay.html">Hôm nay</a></li>
-        <li class="nav-item"><a class="nav-link" href="tt7ngay.html">7 ngày</a></li>
-        <li class="nav-item"><a class="nav-link" href="ttthang.html">Thời tiết tháng</a></li>
-        <li class="nav-item"><a class="nav-link" href="ttthegioi.html">Quốc gia</a></li>
-      </ul>
-    </div>
-  </div>
-</nav>
+    <script>
+        // ========== CẤU HÌNH FIREBASE (THAY BẰNG THÔNG TIN CỦA BẠN) ==========
+        const firebaseConfig = {
+        apiKey: "AIzaSyAypHD1pV7MAFsUdJlecaeBbzXy80KDXXU",
+        authDomain: "khoi-lau.firebaseapp.com",
+        projectId: "khoi-lau",
+        storageBucket: "khoi-lau.firebasestorage.app",
+        messagingSenderId: "60684262127",
+        appId: "1:60684262127:web:4f093d9109a0a91192d91a",
+    
+        };
 
-<main class="container my-5 flex-grow-1">
-  <div class="row justify-content-center">
-    <div class="col-md-6 col-lg-4">
-      <div class="card card-soft p-4 bg-white shadow">
-        <h3 class="text-center mb-3"><i class="bi bi-person-plus me-2"></i>Đăng ký</h3>
-        <form>
-          <div class="mb-3">
-            <label class="form-label"><i class="bi bi-person me-1"></i>Họ và tên</label>
-            <input type="text" class="form-control rounded-pill" placeholder="Nhập họ tên">
-          </div>
-          <div class="mb-3">
-            <label class="form-label"><i class="bi bi-envelope me-1"></i>Email</label>
-            <input type="email" class="form-control rounded-pill" placeholder="Nhập email">
-          </div>
-          <div class="mb-3">
-            <label class="form-label"><i class="bi bi-lock me-1"></i>Mật khẩu</label>
-            <input type="password" class="form-control rounded-pill" placeholder="Tạo mật khẩu">
-          </div>
-          <div class="mb-3">
-            <label class="form-label"><i class="bi bi-lock-fill me-1"></i>Xác nhận mật khẩu</label>
-            <input type="password" class="form-control rounded-pill" placeholder="Nhập lại mật khẩu">
-          </div>
-          <button type="submit" class="btn btn-secondary w-100 rounded-pill py-2 fw-semibold">Đăng ký</button>
-          <p class="text-center mt-3 mb-0">Đã có tài khoản? <a href="dangnhap.html" class="text-secondary">Đăng nhập</a></p>
-        </form>
-      </div>
-    </div>
-  </div>
-</main>
+        firebase.initializeApp(firebaseConfig);
+        const auth = firebase.auth();
 
-<footer class="bg-white border-top py-3 text-center text-muted small mt-auto">
-  <div class="container">
-    © 2025 CloudHarmony
-  </div>
-</footer>
+        // ========== TOGGLE MẬT KHẨU ==========
+        document.querySelectorAll('.password-input').forEach(input => {
+            const btn = input.parentElement.querySelector('.toggle-password');
+            if (btn) {
+                btn.addEventListener('click', () => {
+                    if (input.type === 'password') {
+                        input.type = 'text';
+                        btn.innerHTML = '<i class="bi bi-eye-slash"></i>';
+                    } else {
+                        input.type = 'password';
+                        btn.innerHTML = '<i class="bi bi-eye"></i>';
+                    }
+                });
+            }
+        });
 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+        // ========== ĐĂNG KÝ ==========
+        document.getElementById('registerForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const fullName = document.getElementById('fullName').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const password = document.getElementById('password').value;
+            const confirm = document.getElementById('confirmPassword').value;
+            const errorMsg = document.getElementById('errorMessage');
+            const successMsg = document.getElementById('successMessage');
+
+            errorMsg.classList.add('d-none');
+            successMsg.classList.add('d-none');
+
+            // Kiểm tra
+            if (!fullName || !email || !password || !confirm) {
+                errorMsg.textContent = '⚠️ Vui lòng điền đầy đủ thông tin.';
+                errorMsg.classList.remove('d-none');
+                return;
+            }
+            if (password !== confirm) {
+                errorMsg.textContent = '⚠️ Mật khẩu xác nhận không khớp.';
+                errorMsg.classList.remove('d-none');
+                return;
+            }
+            if (password.length < 6) {
+                errorMsg.textContent = '⚠️ Mật khẩu phải có ít nhất 6 ký tự.';
+                errorMsg.classList.remove('d-none');
+                return;
+            }
+
+            // Đăng ký với Firebase
+            try {
+                const userCredential = await auth.createUserWithEmailAndPassword(email, password);
+                await userCredential.user.updateProfile({ displayName: fullName });
+                successMsg.textContent = '✅ Đăng ký thành công! Chào mừng ' + fullName + '!';
+                successMsg.classList.remove('d-none');
+                setTimeout(() => window.location.href = 'index.html', 2000);
+            } catch (error) {
+                let message = 'Đăng ký thất bại.';
+                if (error.code === 'auth/email-already-in-use') message = 'Email này đã được sử dụng.';
+                else if (error.code === 'auth/invalid-email') message = 'Email không hợp lệ.';
+                else if (error.code === 'auth/weak-password') message = 'Mật khẩu quá yếu.';
+                errorMsg.textContent = '⚠️ ' + message;
+                errorMsg.classList.remove('d-none');
+            }
+        });
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
